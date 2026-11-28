@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T11:20:04.888076+00:00",
+  "generated": "2026-11-28T19:01:41.740824+00:00",
   "count": 30,
-  "failed": 0,
+  "failed": 1,
   "items": [
     {
       "title": "Lola & Lykken joulumyyjäiset 3.12. klo 10-15! 🎄",
@@ -14,12 +14,6 @@
       "link": "https://arabia135.fi/ajankohtaista/tapahtumat/luovuuden-korttelin-joulu/",
       "iso": "2026-11-24T09:54:55+00:00",
       "src": "Arabia 135"
-    },
-    {
-      "title": "Kumpulan tutkijoille 1,2 miljoonaa euroa suurteholaskentaan - helsinki.fi",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWNlNHZkelo4aVlvSk4yUHotX3h5dVBka1JtSkhLN1JPcEc2WmNHSTRuMk5oZTZXZEh6OEdDTDJYQndMWkczakdINVpSdE5ibUZVczNfTW9mSVFlWU9VRG5aMFJXQ2kwMUozbTJUOEZIdzgtcG5TSGtxRmdZbUhjTVJSWGh3R0duSUxkdEdSbW16dHQycXpFZGRjMGNxN3hERV9NTmJQcmlXU0dDYmtadnJjajYwTmtLMUdfSk44ZHFKM2hNYlJ1bk14REtwbmtnVER1RjBzNHlkdw?oc=5",
-      "iso": "2026-11-23T12:21:26+00:00",
-      "src": "Google News"
     },
     {
       "title": "Arabian katufestivaali etsii osa-alue tuottajia ajalle 1.1.–31.5.2027!",
@@ -181,6 +175,12 @@
       "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
       "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
       "iso": "2026-10-01T08:12:46+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Helsingin kävelyfestivaali kutsuu lokakuussa tutkimaan Helsinkiä kävellen!",
+      "link": "https://kaupunginosat.fi/artova/helsingin-kavelyfestivaali-kutsuu-lokakuussa-tutkimaan-helsinkia-kavellen/",
+      "iso": "2026-10-01T07:55:30+00:00",
       "src": "Kaupunginosat.fi"
     }
   ]
