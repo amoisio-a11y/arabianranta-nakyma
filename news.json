@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T16:41:56.664690+00:00",
+  "generated": "2026-11-29T22:53:47.072664+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -112,12 +112,6 @@
       "src": "Helsingin kaupunki"
     },
     {
-      "title": "Pian jo puolet apteekeista tarjoaa rokotuksia – ”Kasvu on ollut hurjaa” - Apteekkari",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
-      "iso": "2026-10-20T07:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Ruohonjuurisarjakuvan kurssi 28.11.2026",
       "link": "https://kaantopaikka.fi/ruohonjuurisarjakuvan-kurssi-28-11-2026/",
       "iso": "2026-10-19T07:22:00+00:00",
@@ -181,6 +175,12 @@
       "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
       "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
       "iso": "2026-10-01T08:12:46+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Helsingin kävelyfestivaali kutsuu lokakuussa tutkimaan Helsinkiä kävellen!",
+      "link": "https://kaupunginosat.fi/artova/helsingin-kavelyfestivaali-kutsuu-lokakuussa-tutkimaan-helsinkia-kavellen/",
+      "iso": "2026-10-01T07:55:30+00:00",
       "src": "Kaupunginosat.fi"
     }
   ]
