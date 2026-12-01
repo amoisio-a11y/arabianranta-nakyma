@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:45:14.421107+00:00",
+  "generated": "2026-12-01T05:11:13.490333+00:00",
   "count": 30,
   "failed": 0,
   "items": [
@@ -14,12 +14,6 @@
       "link": "https://arabia135.fi/ajankohtaista/tapahtumat/luovuuden-korttelin-joulu/",
       "iso": "2026-11-24T09:54:55+00:00",
       "src": "Arabia 135"
-    },
-    {
-      "title": "Kumpulan tutkijoille 1,2 miljoonaa euroa suurteholaskentaan - Helsinki.fi",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWNlNHZkelo4aVlvSk4yUHotX3h5dVBka1JtSkhLN1JPcEc2WmNHSTRuMk5oZTZXZEh6OEdDTDJYQndMWkczakdINVpSdE5ibUZVczNfTW9mSVFlWU9VRG5aMFJXQ2kwMUozbTJUOEZIdzgtcG5TSGtxRmdZbUhjTVJSWGh3R0duSUxkdEdSbW16dHQycXpFZGRjMGNxN3hERV9NTmJQcmlXU0dDYmtadnJjajYwTmtLMUdfSk44ZHFKM2hNYlJ1bk14REtwbmtnVER1RjBzNHlkdw?oc=5",
-      "iso": "2026-11-23T12:21:26+00:00",
-      "src": "Google News"
     },
     {
       "title": "Arabian katufestivaali etsii osa-alue tuottajia ajalle 1.1.–31.5.2027!",
@@ -118,6 +112,12 @@
       "src": "Helsingin kaupunki"
     },
     {
+      "title": "Pian jo puolet apteekeista tarjoaa rokotuksia – ”Kasvu on ollut hurjaa” - Apteekkari",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
+      "iso": "2026-10-20T07:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Ruohonjuurisarjakuvan kurssi 28.11.2026",
       "link": "https://kaantopaikka.fi/ruohonjuurisarjakuvan-kurssi-28-11-2026/",
       "iso": "2026-10-19T07:22:00+00:00",
@@ -154,14 +154,14 @@
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "SDP:n kaupunginhallitusryhmä: Baanoja suunniteltaessa on huomioitava asukkaiden mielipiteet ja turvallisuus - STT Info",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU1M0QzVUQUQzV0ZObXpmLVRaYzc1WXctb1FfOVVCZGRGbktNSFpkUVVyRWlBTDdHUkg1SEJLMW45cmoyampSV1hpLV83N2pLR2pTeG5CWmJpMDFnakhyQWVYX3R3WlVlQ3NtMWVkNmVrcGNzYzNzbld6ZnlRNk1QdkV3R182Yld1aFFUWVJzb045bkoweEhwaTRFWjFNTGlzckJsekZQbUdwVG9OeVBZWnZScXByaDZlblFFclp3QWliaW42TkRqREpPSzBYVTlMVEN0UzJzZmNpSno2VUZOQ2FpMHptZV93cU10cVRrY3NJS2pKR29qdC1MdldWTVhZUWY2NA?oc=5",
+      "title": "Arabianrantaan suunniteltavan pyöräväylän turvallisuutta parannetaan, päättivät Helsingin poliitikot - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHNE9sTldxeGNxRTBwaDVQNlVZVmhVZmFCSGN0aXExaFdSbEM1SnBIckxTLXpQTjVpNFc4bno4OEJvUQ?oc=5",
       "iso": "2026-10-05T07:00:00+00:00",
       "src": "Google News"
     },
     {
-      "title": "Arabianrantaan suunniteltavan pyöräväylän turvallisuutta parannetaan, päättivät Helsingin poliitikot - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHNE9sTldxeGNxRTBwaDVQNlVZVmhVZmFCSGN0aXExaFdSbEM1SnBIckxTLXpQTjVpNFc4bno4OEJvUQ?oc=5",
+      "title": "SDP:n kaupunginhallitusryhmä: Baanoja suunniteltaessa on huomioitava asukkaiden mielipiteet ja turvallisuus - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU1M0QzVUQUQzV0ZObXpmLVRaYzc1WXctb1FfOVVCZGRGbktNSFpkUVVyRWlBTDdHUkg1SEJLMW45cmoyampSV1hpLV83N2pLR2pTeG5CWmJpMDFnakhyQWVYX3R3WlVlQ3NtMWVkNmVrcGNzYzNzbld6ZnlRNk1QdkV3R182Yld1aFFUWVJzb045bkoweEhwaTRFWjFNTGlzckJsekZQbUdwVG9OeVBZWnZScXByaDZlblFFclp3QWliaW42TkRqREpPSzBYVTlMVEN0UzJzZmNpSno2VUZOQ2FpMHptZV93cU10cVRrY3NJS2pKR29qdC1MdldWTVhZUWY2NA?oc=5",
       "iso": "2026-10-05T07:00:00+00:00",
       "src": "Google News"
     },
