@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-03T20:14:15.278331+00:00",
+  "generated": "2026-12-04T10:15:32.913997+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Helsinki etsii kolmelle rakennukselle uusia omistajia hintakilpailuilla",
+      "link": "https://www.hel.fi/fi/uutiset/helsinki-etsii-kolmelle-rakennukselle-uusia-omistajia-hintakilpailuilla",
+      "iso": "2026-12-04T08:15:26+00:00",
+      "src": "Helsingin kaupunki"
+    },
     {
       "title": "Demonin Designjoulu 08.12.2026",
       "link": "https://arabia135.fi/ajankohtaista/tapahtumat/demonin-designjoulu-08-12-2026/",
@@ -38,12 +44,6 @@
       "link": "https://kaupunginosat.fi/artova/arabianrannan-kirjaston-ja-artovan-yhteinen-kaikille-avoin-helsingin-historian-lukupiiri-2-12-klo-18-00-kirjastolla/",
       "iso": "2026-12-01T10:53:09+00:00",
       "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Lola & Lykken joulumyyjäiset 3.12. klo 10-15! 🎄",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/lola-lykken-joulumyyjaiset-3-12-klo-10-15-%f0%9f%8e%84/",
-      "iso": "2026-11-25T08:30:29+00:00",
-      "src": "Arabia 135"
     },
     {
       "title": "Luovuuden korttelin joulu",
@@ -112,12 +112,6 @@
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "Runotaidenäyttely: AH PÄÄSKYSIÄ! 2.11.–2.12.2026",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/runotaidenayttely-ah-paaskysia-2-11-2-12-2026/",
-      "iso": "2026-11-02T07:35:13+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "Kääntöpaikka tarvitsee tukeasi! Osallistu keräykseen!",
       "link": "https://kaantopaikka.fi/kaantopaikka-tarvitsee-tukeasi-osallistu-keraykseen/",
       "iso": "2026-10-28T08:03:10+00:00",
@@ -181,6 +175,12 @@
       "title": "Artova järjestää asukastilaisuuden kirjastolla 6.10. Arabianbaanaan liittyen. Lähde mukaan!",
       "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukastilaisuuden-kirjastolla-6-10-arabianbaanaan-liittyen-lahde-mukaan/",
       "iso": "2026-10-01T15:12:54+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
+      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
+      "iso": "2026-10-01T08:12:46+00:00",
       "src": "Kaupunginosat.fi"
     }
   ]
