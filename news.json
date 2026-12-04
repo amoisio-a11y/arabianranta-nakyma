@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-04T10:15:32.913997+00:00",
+  "generated": "2026-12-04T19:17:57.136493+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Yhteispiha 7: Istutusten laajentaminen",
+      "link": "https://arabianpalvelu.fi/yhteispiha-7-istutusten-laajentaminen/",
+      "iso": "2026-12-04T10:29:36+00:00",
+      "src": "Arabian Palvelu"
+    },
     {
       "title": "Helsinki etsii kolmelle rakennukselle uusia omistajia hintakilpailuilla",
       "link": "https://www.hel.fi/fi/uutiset/helsinki-etsii-kolmelle-rakennukselle-uusia-omistajia-hintakilpailuilla",
@@ -175,12 +181,6 @@
       "title": "Artova järjestää asukastilaisuuden kirjastolla 6.10. Arabianbaanaan liittyen. Lähde mukaan!",
       "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukastilaisuuden-kirjastolla-6-10-arabianbaanaan-liittyen-lahde-mukaan/",
       "iso": "2026-10-01T15:12:54+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
-      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
-      "iso": "2026-10-01T08:12:46+00:00",
       "src": "Kaupunginosat.fi"
     }
   ]
