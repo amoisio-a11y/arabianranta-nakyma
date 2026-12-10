@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T13:40:19.796061+00:00",
+  "generated": "2026-12-10T04:35:04.157728+00:00",
   "count": 30,
-  "failed": 0,
+  "failed": 1,
   "items": [
     {
       "title": "Yhteispiha 7: Istutusten laajentaminen",
@@ -14,12 +14,6 @@
       "link": "https://www.hel.fi/fi/uutiset/helsinki-etsii-kolmelle-rakennukselle-uusia-omistajia-hintakilpailuilla",
       "iso": "2026-12-04T08:15:26+00:00",
       "src": "Helsingin kaupunki"
-    },
-    {
-      "title": "Demonin Designjoulu 08.12.2026",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/demonin-designjoulu-08-12-2026/",
-      "iso": "2026-12-03T10:45:31+00:00",
-      "src": "Arabia 135"
     },
     {
       "title": "Mitä tänään tekisi mieli?",
@@ -106,16 +100,16 @@
       "src": "Kaupunginosat.fi"
     },
     {
-      "title": "Jatkeen Urban Partnersille rakentama Juli Arabianrannan Illuusio valmis | Jatke Oy - STT Info",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdVlNMTVaMTNleGloRl90TVAwVzNsWURObXd6N2dGa0pNcFlaYXd6cUhBNEt0YXlDT21KbFM1a0tsWXJ6TUJxcmppbDJmZmhXdUpvSlJ5akRicm5jWHpUendTVHVYeXl6UWhSZGNRMXdCdDMwSktPa2hRLTU4RXRlQUNUZEJkRG5IWEg3d241X2pwclAyY0Q5QUU3MHR5MTR2MnI4X2hVVkRGYVlGdkpNWF9OQlRfNklMX0t3U3JNZjZTNXBEX2pjMVctdkNvTHVIdUR2enF3SQ?oc=5",
-      "iso": "2026-11-03T08:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Isänpäivän brunssi Iguana Arabiassa",
       "link": "https://kauppakeskusarabia.fi/isanpaivan-brunssi-iguana-arabiassa/",
       "iso": "2026-11-02T16:09:14+00:00",
       "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Väriloistoa näyttely 2.12.2026-29.1.2027",
+      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/runotaidenayttely-ah-paaskysia-2-11-2-12-2026/",
+      "iso": "2026-11-02T07:35:13+00:00",
+      "src": "Arabia 135"
     },
     {
       "title": "Kääntöpaikka tarvitsee tukeasi! Osallistu keräykseen!",
@@ -136,12 +130,6 @@
       "src": "Helsingin kaupunki"
     },
     {
-      "title": "Pian jo puolet apteekeista tarjoaa rokotuksia – ”Kasvu on ollut hurjaa” - Apteekkari",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
-      "iso": "2026-10-20T07:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "Pikkujoulut Luovuuden Korttelissa",
       "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
       "iso": "2026-10-16T11:32:49+00:00",
@@ -160,28 +148,40 @@
       "src": "Arabia 135"
     },
     {
-      "title": "Pyöräily | Helsingin Arabianrannassa kasvaa kiukku, uutta baanaa pidetään vaarallisena - HS.fi",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01bTh2MWdZMDhnbWpiUWpfQjFtWTNHT3hidjlKNmlFdUNZc2s0REJVak5ocVJNdTRPeVp1S1JFYmdqQ1A0TlVxUXQ3V2pmNm1oSnVCSzNqLWhkczdPemc?oc=5",
-      "iso": "2026-10-07T07:00:00+00:00",
-      "src": "Google News"
-    },
-    {
       "title": "SILMÄSET-OPTIKON TAPAHTUMAVIIKKO 19.–24.10.",
       "link": "https://kauppakeskusarabia.fi/silmaset-optikon-tapahtumaviikko-19-24-10/",
       "iso": "2026-10-05T10:03:46+00:00",
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "Arabianrantaan suunniteltavan pyöräväylän turvallisuutta parannetaan, päättivät Helsingin poliitikot - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHNE9sTldxeGNxRTBwaDVQNlVZVmhVZmFCSGN0aXExaFdSbEM1SnBIckxTLXpQTjVpNFc4bno4OEJvUQ?oc=5",
-      "iso": "2026-10-05T07:00:00+00:00",
-      "src": "Google News"
+      "title": "Artova järjestää asukastilaisuuden kirjastolla 6.10. Arabianbaanaan liittyen. Lähde mukaan!",
+      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukastilaisuuden-kirjastolla-6-10-arabianbaanaan-liittyen-lahde-mukaan/",
+      "iso": "2026-10-01T15:12:54+00:00",
+      "src": "Kaupunginosat.fi"
     },
     {
-      "title": "SDP:n kaupunginhallitusryhmä: Baanoja suunniteltaessa on huomioitava asukkaiden mielipiteet ja turvallisuus - STT Info",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU1M0QzVUQUQzV0ZObXpmLVRaYzc1WXctb1FfOVVCZGRGbktNSFpkUVVyRWlBTDdHUkg1SEJLMW45cmoyampSV1hpLV83N2pLR2pTeG5CWmJpMDFnakhyQWVYX3R3WlVlQ3NtMWVkNmVrcGNzYzNzbld6ZnlRNk1QdkV3R182Yld1aFFUWVJzb045bkoweEhwaTRFWjFNTGlzckJsekZQbUdwVG9OeVBZWnZScXByaDZlblFFclp3QWliaW42TkRqREpPSzBYVTlMVEN0UzJzZmNpSno2VUZOQ2FpMHptZV93cU10cVRrY3NJS2pKR29qdC1MdldWTVhZUWY2NA?oc=5",
-      "iso": "2026-10-05T07:00:00+00:00",
-      "src": "Google News"
+      "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
+      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
+      "iso": "2026-10-01T08:12:46+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Helsingin kävelyfestivaali kutsuu lokakuussa tutkimaan Helsinkiä kävellen!",
+      "link": "https://kaupunginosat.fi/artova/helsingin-kavelyfestivaali-kutsuu-lokakuussa-tutkimaan-helsinkia-kavellen/",
+      "iso": "2026-10-01T07:55:30+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Roosa Nauha 💗 Lindex",
+      "link": "https://kauppakeskusarabia.fi/roosanauhalindex/",
+      "iso": "2026-10-01T06:30:35+00:00",
+      "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Poetry and literature meetup",
+      "link": "https://kaantopaikka.fi/poetry-and-literature-meetup/",
+      "iso": "2026-09-28T11:35:41+00:00",
+      "src": "Kylätalo Kääntöpaikka"
     }
   ]
 }
