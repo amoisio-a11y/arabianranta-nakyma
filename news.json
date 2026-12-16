@@ -1,8 +1,26 @@
 {
-  "generated": "2026-12-15T07:58:11.599890+00:00",
+  "generated": "2026-12-16T03:29:41.883081+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Jouluaattona 24.12. klo 10.30 joulurauhan julistus!",
+      "link": "https://kaupunginosat.fi/artova/jouluaattona-24-12-klo-10-30-joulurauhan-julistus/",
+      "iso": "2026-12-15T11:26:32+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Rauhankuoro kutsuu kaikkia halukkaita mukaan laulamaan yhdessä!",
+      "link": "https://kaupunginosat.fi/artova/rauhankuoro-kutsuu-kaikkia-halukkaita-mukaan-laulamaan-yhdessa/",
+      "iso": "2026-12-15T11:01:00+00:00",
+      "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "LÄPIKUULTAVA-näyttely",
+      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/lapikuultavaa-nayttely/",
+      "iso": "2026-12-15T10:21:59+00:00",
+      "src": "Arabia 135"
+    },
     {
       "title": "Autopaikkojen sähkötolppien uusi huoltosopimus 1.1.2027 alkaen",
       "link": "https://arabianpalvelu.fi/autopaikkojen-sahkotolppien-uusi-huoltosopimus-1-1-2027-alkaen/",
@@ -52,10 +70,28 @@
       "src": "Kauppakeskus Arabia"
     },
     {
+      "title": "Väriloistoa näyttely 2.12.2026-29.1.2027",
+      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/runotaidenayttely-ah-paaskysia-2-11-2-12-2026/",
+      "iso": "2026-12-02T07:35:13+00:00",
+      "src": "Arabia 135"
+    },
+    {
       "title": "Arabianrannan kirjaston ja Artovan yhteinen, kaikille avoin Helsingin historian lukupiiri 2.12. klo 18.00 kirjastolla!",
       "link": "https://kaupunginosat.fi/artova/arabianrannan-kirjaston-ja-artovan-yhteinen-kaikille-avoin-helsingin-historian-lukupiiri-2-12-klo-18-00-kirjastolla/",
       "iso": "2026-12-01T10:53:09+00:00",
       "src": "Kaupunginosat.fi"
+    },
+    {
+      "title": "Tired Unclella tapahtuu 🎶🍺",
+      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/tired-unclella-tapahtuu-%f0%9f%8e%b6%f0%9f%8d%ba/",
+      "iso": "2026-12-01T10:38:09+00:00",
+      "src": "Arabia 135"
+    },
+    {
+      "title": "F-Musiikin uusi myymälä avattu kortteliin",
+      "link": "https://arabia135.fi/ajankohtaista/tiedotteet-artikkelit/f-musiikin-uusi-myymala-avattu-kortteliin/",
+      "iso": "2026-12-01T10:02:22+00:00",
+      "src": "Arabia 135"
     },
     {
       "title": "Luovuuden korttelin joulu",
@@ -124,12 +160,6 @@
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "Väriloistoa näyttely 2.12.2026-29.1.2027",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/runotaidenayttely-ah-paaskysia-2-11-2-12-2026/",
-      "iso": "2026-11-02T07:35:13+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "Kääntöpaikka tarvitsee tukeasi! Osallistu keräykseen!",
       "link": "https://kaantopaikka.fi/kaantopaikka-tarvitsee-tukeasi-osallistu-keraykseen/",
       "iso": "2026-10-28T08:03:10+00:00",
@@ -152,36 +182,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
       "iso": "2026-10-20T07:00:00+00:00",
       "src": "Google News"
-    },
-    {
-      "title": "Pikkujoulut Luovuuden Korttelissa",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
-      "iso": "2026-10-16T11:32:49+00:00",
-      "src": "Arabia 135"
-    },
-    {
-      "title": "Lounas Kauppakeskus Arabiassa",
-      "link": "https://kauppakeskusarabia.fi/lounas-kauppakeskus-arabiassa/",
-      "iso": "2026-10-13T05:49:23+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "Tired Unclella tapahtuu 🎶🍺",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/tired-unclella-tapahtuu-%f0%9f%8e%b6%f0%9f%8d%ba/",
-      "iso": "2026-10-07T09:38:09+00:00",
-      "src": "Arabia 135"
-    },
-    {
-      "title": "Pyöräily | Helsingin Arabianrannassa kasvaa kiukku, uutta baanaa pidetään vaarallisena - HS.fi",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01bTh2MWdZMDhnbWpiUWpfQjFtWTNHT3hidjlKNmlFdUNZc2s0REJVak5ocVJNdTRPeVp1S1JFYmdqQ1A0TlVxUXQ3V2pmNm1oSnVCSzNqLWhkczdPemc?oc=5",
-      "iso": "2026-10-07T07:00:00+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "SILMÄSET-OPTIKON TAPAHTUMAVIIKKO 19.–24.10.",
-      "link": "https://kauppakeskusarabia.fi/silmaset-optikon-tapahtumaviikko-19-24-10/",
-      "iso": "2026-10-05T10:03:46+00:00",
-      "src": "Kauppakeskus Arabia"
     }
   ]
 }
