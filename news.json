@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T20:01:56.160035+00:00",
+  "generated": "2026-12-18T23:39:44.549896+00:00",
   "count": 30,
-  "failed": 2,
+  "failed": 1,
   "items": [
     {
       "title": "Intiankadun Lippakiskalla julistetaan joulurauha 24.12. klo 10.30!",
@@ -22,16 +22,16 @@
       "src": "Kaupunginosat.fi"
     },
     {
-      "title": "LÄPIKUULTAVA-näyttely",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/lapikuultavaa-nayttely/",
-      "iso": "2026-12-15T10:21:59+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "Autopaikkojen sähkötolppien uusi huoltosopimus 1.1.2027 alkaen",
       "link": "https://arabianpalvelu.fi/autopaikkojen-sahkotolppien-uusi-huoltosopimus-1-1-2027-alkaen/",
       "iso": "2026-12-11T13:55:04+00:00",
       "src": "Arabian Palvelu"
+    },
+    {
+      "title": "Joulu | Onko tämä Helsingin hienoin jouluikkuna? Keksijä Janne Käpylehto rakensi liikkuvan karusellin - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VlROVUJrUTQza0JHc3E3Z0V5SFhVbHlUVEVwVm1KWnpwZHVpNjIydHdscmwzWlVnV0RWNURkQ3F5UWFZeTg5Tjg4V1UxbmFrSEJ6OEtzLVgtaTFvbmc?oc=5",
+      "iso": "2026-12-11T11:18:00+00:00",
+      "src": "Google News"
     },
     {
       "title": "Yhteispiha 7: Istutusten laajentaminen",
@@ -64,33 +64,15 @@
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "Väriloistoa näyttely 2.12.2026-29.1.2027",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/runotaidenayttely-ah-paaskysia-2-11-2-12-2026/",
-      "iso": "2026-12-02T07:35:13+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "Arabianrannan kirjaston ja Artovan yhteinen, kaikille avoin Helsingin historian lukupiiri 2.12. klo 18.00 kirjastolla!",
       "link": "https://kaupunginosat.fi/artova/arabianrannan-kirjaston-ja-artovan-yhteinen-kaikille-avoin-helsingin-historian-lukupiiri-2-12-klo-18-00-kirjastolla/",
       "iso": "2026-12-01T10:53:09+00:00",
       "src": "Kaupunginosat.fi"
     },
     {
-      "title": "Tired Unclella tapahtuu 🎶🍺",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/tired-unclella-tapahtuu-%f0%9f%8e%b6%f0%9f%8d%ba/",
-      "iso": "2026-12-01T10:38:09+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "F-Musiikin uusi myymälä avattu kortteliin",
       "link": "https://arabia135.fi/ajankohtaista/tiedotteet-artikkelit/f-musiikin-uusi-myymala-avattu-kortteliin/",
       "iso": "2026-12-01T10:02:22+00:00",
-      "src": "Arabia 135"
-    },
-    {
-      "title": "Luovuuden korttelin joulu",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/luovuuden-korttelin-joulu/",
-      "iso": "2026-11-24T09:54:55+00:00",
       "src": "Arabia 135"
     },
     {
@@ -172,16 +154,34 @@
       "src": "Google News"
     },
     {
-      "title": "Pikkujoulut Luovuuden Korttelissa",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
-      "iso": "2026-10-16T11:32:49+00:00",
-      "src": "Arabia 135"
-    },
-    {
       "title": "Lounas Kauppakeskus Arabiassa",
       "link": "https://kauppakeskusarabia.fi/lounas-kauppakeskus-arabiassa/",
       "iso": "2026-10-13T05:49:23+00:00",
       "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Pyöräily | Helsingin Arabianrannassa kasvaa kiukku, uutta baanaa pidetään vaarallisena - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01bTh2MWdZMDhnbWpiUWpfQjFtWTNHT3hidjlKNmlFdUNZc2s0REJVak5ocVJNdTRPeVp1S1JFYmdqQ1A0TlVxUXQ3V2pmNm1oSnVCSzNqLWhkczdPemc?oc=5",
+      "iso": "2026-10-07T07:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "SILMÄSET-OPTIKON TAPAHTUMAVIIKKO 19.–24.10.",
+      "link": "https://kauppakeskusarabia.fi/silmaset-optikon-tapahtumaviikko-19-24-10/",
+      "iso": "2026-10-05T10:03:46+00:00",
+      "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Arabianrantaan suunniteltavan pyöräväylän turvallisuutta parannetaan, päättivät Helsingin poliitikot - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHNE9sTldxeGNxRTBwaDVQNlVZVmhVZmFCSGN0aXExaFdSbEM1SnBIckxTLXpQTjVpNFc4bno4OEJvUQ?oc=5",
+      "iso": "2026-10-05T07:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "SDP:n kaupunginhallitusryhmä: Baanoja suunniteltaessa on huomioitava asukkaiden mielipiteet ja turvallisuus - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU1M0QzVUQUQzV0ZObXpmLVRaYzc1WXctb1FfOVVCZGRGbktNSFpkUVVyRWlBTDdHUkg1SEJLMW45cmoyampSV1hpLV83N2pLR2pTeG5CWmJpMDFnakhyQWVYX3R3WlVlQ3NtMWVkNmVrcGNzYzNzbld6ZnlRNk1QdkV3R182Yld1aFFUWVJzb045bkoweEhwaTRFWjFNTGlzckJsekZQbUdwVG9OeVBZWnZScXByaDZlblFFclp3QWliaW42TkRqREpPSzBYVTlMVEN0UzJzZmNpSno2VUZOQ2FpMHptZV93cU10cVRrY3NJS2pKR29qdC1MdldWTVhZUWY2NA?oc=5",
+      "iso": "2026-10-05T07:00:00+00:00",
+      "src": "Google News"
     }
   ]
 }
