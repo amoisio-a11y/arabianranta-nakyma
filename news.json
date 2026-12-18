@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-18T02:32:51.586844+00:00",
+  "generated": "2026-12-18T08:46:14.261231+00:00",
   "count": 30,
   "failed": 0,
   "items": [
+    {
+      "title": "Intiankadun Lippakiskalla julistetaan joulurauha 24.12. klo 10.30!",
+      "link": "https://kaantopaikka.fi/intiankadun-lippakiskalla-julistetaan-joulurauha-24-12-klo-10-30/",
+      "iso": "2026-12-18T08:05:01+00:00",
+      "src": "Kylätalo Kääntöpaikka"
+    },
     {
       "title": "Jouluaattona 24.12. klo 10.30 joulurauhan julistus!",
       "link": "https://kaupunginosat.fi/artova/jouluaattona-24-12-klo-10-30-joulurauhan-julistus/",
@@ -52,15 +58,9 @@
       "src": "Kauppakeskus Arabia"
     },
     {
-      "title": "Jouluikkunan julkistus & piparipaja 9.12.!",
+      "title": "Jouluikkuna Lumikaruselli nähtävissä 7.1. asti!",
       "link": "https://kaantopaikka.fi/jouluikkunan-julkistus-piparipaja-9-12/",
       "iso": "2026-12-02T16:37:49+00:00",
-      "src": "Kylätalo Kääntöpaikka"
-    },
-    {
-      "title": "Freelance-graafikoiden joulumyyjäiset 12.-13.12.",
-      "link": "https://kaantopaikka.fi/freelance-graafikoiden-joulumyyjaiset-12-13-12-2/",
-      "iso": "2026-12-02T16:22:15+00:00",
       "src": "Kylätalo Kääntöpaikka"
     },
     {
@@ -124,12 +124,6 @@
       "src": "Kylätalo Kääntöpaikka"
     },
     {
-      "title": "Jouluinen yhteyspelirieha 12.12. klo 16.30-22!",
-      "link": "https://kaantopaikka.fi/jouluinen-yhteyspelirieha-12-12-klo-16-30-22/",
-      "iso": "2026-11-11T10:08:59+00:00",
-      "src": "Kylätalo Kääntöpaikka"
-    },
-    {
       "title": "Pinta-joulumyyjäiset saapuvat Helsinkiin!",
       "link": "https://kaupunginosat.fi/artova/pinta-joulumyyjaiset-saapuvat-helsinkiin/",
       "iso": "2026-11-11T09:04:18+00:00",
@@ -182,6 +176,12 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
       "iso": "2026-10-20T07:00:00+00:00",
       "src": "Google News"
+    },
+    {
+      "title": "Pikkujoulut Luovuuden Korttelissa",
+      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
+      "iso": "2026-10-16T11:32:49+00:00",
+      "src": "Arabia 135"
     }
   ]
 }
