@@ -1,8 +1,14 @@
 {
-  "generated": "2026-12-22T23:58:12.313372+00:00",
+  "generated": "2026-12-23T04:49:10.513403+00:00",
   "count": 30,
-  "failed": 5,
+  "failed": 0,
   "items": [
+    {
+      "title": "Intiankadun Lippakiskalla julistetaan joulurauha 24.12. klo 10.30!",
+      "link": "https://kaantopaikka.fi/intiankadun-lippakiskalla-julistetaan-joulurauha-24-12-klo-10-30/",
+      "iso": "2026-12-18T08:05:01+00:00",
+      "src": "Kylätalo Kääntöpaikka"
+    },
     {
       "title": "Jouluaattona 24.12. klo 10.30 joulurauhan julistus!",
       "link": "https://kaupunginosat.fi/artova/jouluaattona-24-12-klo-10-30-joulurauhan-julistus/",
@@ -22,6 +28,24 @@
       "src": "Arabia 135"
     },
     {
+      "title": "Autopaikkojen sähkötolppien uusi huoltosopimus 1.1.2027 alkaen",
+      "link": "https://arabianpalvelu.fi/autopaikkojen-sahkotolppien-uusi-huoltosopimus-1-1-2027-alkaen/",
+      "iso": "2026-12-11T13:55:04+00:00",
+      "src": "Arabian Palvelu"
+    },
+    {
+      "title": "Joulu | Onko tämä Helsingin hienoin jouluikkuna? Keksijä Janne Käpylehto rakensi liikkuvan karusellin - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VlROVUJrUTQza0JHc3E3Z0V5SFhVbHlUVEVwVm1KWnpwZHVpNjIydHdscmwzWlVnV0RWNURkQ3F5UWFZeTg5Tjg4V1UxbmFrSEJ6OEtzLVgtaTFvbmc?oc=5",
+      "iso": "2026-12-11T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
+      "title": "Yhteispiha 7: Istutusten laajentaminen",
+      "link": "https://arabianpalvelu.fi/yhteispiha-7-istutusten-laajentaminen/",
+      "iso": "2026-12-04T10:29:36+00:00",
+      "src": "Arabian Palvelu"
+    },
+    {
       "title": "Helsinki etsii kolmelle rakennukselle uusia omistajia hintakilpailuilla",
       "link": "https://www.hel.fi/fi/uutiset/helsinki-etsii-kolmelle-rakennukselle-uusia-omistajia-hintakilpailuilla",
       "iso": "2026-12-04T08:15:26+00:00",
@@ -32,6 +56,12 @@
       "link": "https://kauppakeskusarabia.fi/mita-tanaan-tekisi-mieli-%f0%9f%8d%a3%f0%9f%8d%95%f0%9f%8c%ae/",
       "iso": "2026-12-03T07:51:05+00:00",
       "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Jouluikkuna Lumikaruselli nähtävissä 7.1. asti!",
+      "link": "https://kaantopaikka.fi/jouluikkunan-julkistus-piparipaja-9-12/",
+      "iso": "2026-12-02T16:37:49+00:00",
+      "src": "Kylätalo Kääntöpaikka"
     },
     {
       "title": "Joulu aivan lähelläsi la 12.12. & 19.12.",
@@ -82,6 +112,18 @@
       "src": "Kauppakeskus Arabia"
     },
     {
+      "title": "Yhteispiha 13: Pajujen alasleikkuu",
+      "link": "https://arabianpalvelu.fi/yhteispiha-13-pajujen-alasleikkuu/",
+      "iso": "2026-11-17T13:03:56+00:00",
+      "src": "Arabian Palvelu"
+    },
+    {
+      "title": "Kielikahvila Kääntöpaikalla keskiviikkoisin!",
+      "link": "https://kaantopaikka.fi/kaantopaikan-kielikahvila/",
+      "iso": "2026-11-16T13:49:29+00:00",
+      "src": "Kylätalo Kääntöpaikka"
+    },
+    {
       "title": "Pinta-joulumyyjäiset saapuvat Helsinkiin!",
       "link": "https://kaupunginosat.fi/artova/pinta-joulumyyjaiset-saapuvat-helsinkiin/",
       "iso": "2026-11-11T09:04:18+00:00",
@@ -100,10 +142,22 @@
       "src": "Kaupunginosat.fi"
     },
     {
+      "title": "Jatkeen Urban Partnersille rakentama Juli Arabianrannan Illuusio valmis | Jatke Oy - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdVlNMTVaMTNleGloRl90TVAwVzNsWURObXd6N2dGa0pNcFlaYXd6cUhBNEt0YXlDT21KbFM1a0tsWXJ6TUJxcmppbDJmZmhXdUpvSlJ5akRicm5jWHpUendTVHVYeXl6UWhSZGNRMXdCdDMwSktPa2hRLTU4RXRlQUNUZEJkRG5IWEg3d241X2pwclAyY0Q5QUU3MHR5MTR2MnI4X2hVVkRGYVlGdkpNWF9OQlRfNklMX0t3U3JNZjZTNXBEX2pjMVctdkNvTHVIdUR2enF3SQ?oc=5",
+      "iso": "2026-11-03T08:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Isänpäivän brunssi Iguana Arabiassa",
       "link": "https://kauppakeskusarabia.fi/isanpaivan-brunssi-iguana-arabiassa/",
       "iso": "2026-11-02T16:09:14+00:00",
       "src": "Kauppakeskus Arabia"
+    },
+    {
+      "title": "Kääntöpaikka tarvitsee tukeasi! Osallistu keräykseen!",
+      "link": "https://kaantopaikka.fi/kaantopaikka-tarvitsee-tukeasi-osallistu-keraykseen/",
+      "iso": "2026-10-28T08:03:10+00:00",
+      "src": "Kylätalo Kääntöpaikka"
     },
     {
       "title": "Kekri tulee taas – uskallatko mukaan? 🐐",
@@ -118,70 +172,16 @@
       "src": "Helsingin kaupunki"
     },
     {
+      "title": "Pian jo puolet apteekeista tarjoaa rokotuksia – ”Kasvu on ollut hurjaa” - Apteekkari",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
+      "iso": "2026-10-20T07:00:00+00:00",
+      "src": "Google News"
+    },
+    {
       "title": "Pikkujoulut Luovuuden Korttelissa",
       "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
       "iso": "2026-10-16T11:32:49+00:00",
       "src": "Arabia 135"
-    },
-    {
-      "title": "Lounas Kauppakeskus Arabiassa",
-      "link": "https://kauppakeskusarabia.fi/lounas-kauppakeskus-arabiassa/",
-      "iso": "2026-10-13T05:49:23+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "SILMÄSET-OPTIKON TAPAHTUMAVIIKKO 19.–24.10.",
-      "link": "https://kauppakeskusarabia.fi/silmaset-optikon-tapahtumaviikko-19-24-10/",
-      "iso": "2026-10-05T10:03:46+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "Artova järjestää asukastilaisuuden kirjastolla 6.10. Arabianbaanaan liittyen. Lähde mukaan!",
-      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukastilaisuuden-kirjastolla-6-10-arabianbaanaan-liittyen-lahde-mukaan/",
-      "iso": "2026-10-01T15:12:54+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Artova järjestää asukasillan 6.10. liittyen Arabianbaanan suunnitelmiin",
-      "link": "https://kaupunginosat.fi/artova/artova-jarjestaa-asukasillan-6-10-liittyen-arabianbaanan-suunnitelmiin/",
-      "iso": "2026-10-01T08:12:46+00:00",
-      "src": "Kaupunginosat.fi"
-    },
-    {
-      "title": "Roosa Nauha 💗 Lindex",
-      "link": "https://kauppakeskusarabia.fi/roosanauhalindex/",
-      "iso": "2026-10-01T06:30:35+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "Speed Photon valokuva-automaatti avautuu Arabiaan lokakuussa",
-      "link": "https://kauppakeskusarabia.fi/speed-photon-valokuva-automaatti-avautuu-arabiaan-lokakuussa/",
-      "iso": "2026-09-15T08:19:27+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "Uusi kerrostalo valmistuu Arabian ytimeen – vastuullista asumista palveluiden keskellä",
-      "link": "https://kauppakeskusarabia.fi/uusi-kerrostalo-valmistuu-arabian-ytimeen-vastuullista-asumista-palveluiden-keskella/",
-      "iso": "2026-09-14T09:18:37+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "Levysoittorasia: Musikaalinen aikamatka menneisyyteen",
-      "link": "https://www.tekniikanmuseo.fi/levysoittorasia-musikaalinen-aikamatka-menneisyyteen/",
-      "iso": "2026-08-26T10:30:28+00:00",
-      "src": "Tekniikan museo"
-    },
-    {
-      "title": "Syyspidot la 5.9. klo 11-15",
-      "link": "https://kauppakeskusarabia.fi/syyspidot-kutsuvat-koko-perheen-arabiaan-5-9/",
-      "iso": "2026-08-26T04:07:05+00:00",
-      "src": "Kauppakeskus Arabia"
-    },
-    {
-      "title": "ALKU&JUURI PUOTI SIJAITSEE PASILASSA",
-      "link": "https://hyotykasviyhdistys.fi/tapahtumat/puoti-aukeaa-uudessa-osoitteessa/",
-      "iso": "2026-08-25T13:39:29+00:00",
-      "src": "Annalan huvila"
     }
   ]
 }
