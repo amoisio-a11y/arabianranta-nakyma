@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T16:46:16.574178+00:00",
+  "generated": "2026-12-25T21:46:59.415515+00:00",
   "count": 30,
-  "failed": 2,
+  "failed": 0,
   "items": [
     {
       "title": "Jouluntaikaa kaikille! Kääntöpaikan ovet auki jälleen 11.1.2027",
@@ -38,6 +38,12 @@
       "link": "https://arabianpalvelu.fi/autopaikkojen-sahkotolppien-uusi-huoltosopimus-1-1-2027-alkaen/",
       "iso": "2026-12-11T13:55:04+00:00",
       "src": "Arabian Palvelu"
+    },
+    {
+      "title": "Joulu | Onko tämä Helsingin hienoin jouluikkuna? Keksijä Janne Käpylehto rakensi liikkuvan karusellin - HS.fi",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VlROVUJrUTQza0JHc3E3Z0V5SFhVbHlUVEVwVm1KWnpwZHVpNjIydHdscmwzWlVnV0RWNURkQ3F5UWFZeTg5Tjg4V1UxbmFrSEJ6OEtzLVgtaTFvbmc?oc=5",
+      "iso": "2026-12-11T08:00:00+00:00",
+      "src": "Google News"
     },
     {
       "title": "Yhteispiha 7: Istutusten laajentaminen",
@@ -175,12 +181,6 @@
       "title": "Pian jo puolet apteekeista tarjoaa rokotuksia – ”Kasvu on ollut hurjaa” - Apteekkari",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcksxRU1RYXZYS3hfUEZfdDZhM3Q1N2tIQWd3Wnkwcm9hNWRHNEtYZmswWlp0MWhWRFBrT0tRdWhJRmxXck16SFpkSC1CaWJJVE9Vb0tHMXdyMEkxeGpZRFFQREdmRUk0TGJ0aENJMWQyajBBVU9jZnRyUHdMZVJpOHNkdmgtNF9PdzRpRE1GSHg4bWxoVVp6eHd4bXdsWmZvRlZ6WA?oc=5",
       "iso": "2026-10-20T07:00:00+00:00",
-      "src": "Google News"
-    },
-    {
-      "title": "Helsingin kantakaupunki vilisee pian sotilaita – tässä syy - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Va3Jmc2xZUk9Na1FkR1FlcXhfYTQ3Z2NqOVhoZHM5QXNkQ0pQcTR1cmxZYkZsdTN5SkxvYjRGUENRenFBM1ZxRm53NWZWcV9yTzZnd1ZXZWpOU2lR?oc=5",
-      "iso": "2026-10-19T07:00:00+00:00",
       "src": "Google News"
     }
   ]
