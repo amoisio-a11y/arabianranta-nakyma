@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T08:41:08.736314+00:00",
+  "generated": "2026-12-30T16:31:16.667786+00:00",
   "count": 30,
-  "failed": 1,
+  "failed": 2,
   "items": [
     {
       "title": "Jouluntaikaa kaikille! Kääntöpaikan ovet auki jälleen 11.1.2027",
@@ -34,10 +34,16 @@
       "src": "Arabia 135"
     },
     {
-      "title": "Joulu | Onko tämä Helsingin hienoin jouluikkuna? Keksijä Janne Käpylehto rakensi liikkuvan karusellin - HS.fi",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95VlROVUJrUTQza0JHc3E3Z0V5SFhVbHlUVEVwVm1KWnpwZHVpNjIydHdscmwzWlVnV0RWNURkQ3F5UWFZeTg5Tjg4V1UxbmFrSEJ6OEtzLVgtaTFvbmc?oc=5",
-      "iso": "2026-12-11T08:00:00+00:00",
-      "src": "Google News"
+      "title": "Autopaikkojen sähkötolppien uusi huoltosopimus 1.1.2027 alkaen",
+      "link": "https://arabianpalvelu.fi/autopaikkojen-sahkotolppien-uusi-huoltosopimus-1-1-2027-alkaen/",
+      "iso": "2026-12-11T13:55:04+00:00",
+      "src": "Arabian Palvelu"
+    },
+    {
+      "title": "Yhteispiha 7: Istutusten laajentaminen",
+      "link": "https://arabianpalvelu.fi/yhteispiha-7-istutusten-laajentaminen/",
+      "iso": "2026-12-04T10:29:36+00:00",
+      "src": "Arabian Palvelu"
     },
     {
       "title": "Helsinki etsii kolmelle rakennukselle uusia omistajia hintakilpailuilla",
@@ -106,6 +112,12 @@
       "src": "Kauppakeskus Arabia"
     },
     {
+      "title": "Yhteispiha 13: Pajujen alasleikkuu",
+      "link": "https://arabianpalvelu.fi/yhteispiha-13-pajujen-alasleikkuu/",
+      "iso": "2026-11-17T13:03:56+00:00",
+      "src": "Arabian Palvelu"
+    },
+    {
       "title": "Kielikahvila Kääntöpaikalla keskiviikkoisin!",
       "link": "https://kaantopaikka.fi/kaantopaikan-kielikahvila/",
       "iso": "2026-11-16T13:49:29+00:00",
@@ -170,18 +182,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Va3Jmc2xZUk9Na1FkR1FlcXhfYTQ3Z2NqOVhoZHM5QXNkQ0pQcTR1cmxZYkZsdTN5SkxvYjRGUENRenFBM1ZxRm53NWZWcV9yTzZnd1ZXZWpOU2lR?oc=5",
       "iso": "2026-10-19T07:00:00+00:00",
       "src": "Google News"
-    },
-    {
-      "title": "Pikkujoulut Luovuuden Korttelissa",
-      "link": "https://arabia135.fi/ajankohtaista/tapahtumat/pikkujoulut-luovuuden-korttelissa/",
-      "iso": "2026-10-16T11:32:49+00:00",
-      "src": "Arabia 135"
-    },
-    {
-      "title": "Lounas Kauppakeskus Arabiassa",
-      "link": "https://kauppakeskusarabia.fi/lounas-kauppakeskus-arabiassa/",
-      "iso": "2026-10-13T05:49:23+00:00",
-      "src": "Kauppakeskus Arabia"
     }
   ]
 }
